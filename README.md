@@ -2,7 +2,6 @@
 - 👀 I’m interested in Developing Applications for fun!
 - 🌱 I’m currently learning more advanced GIT!
 - 💞️ I’m looking to collaborate on anything!
-- 📫 How to reach me jmakovics1@gmail.com
 
 <!---
 JamesMakovics/JamesMakovics is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
